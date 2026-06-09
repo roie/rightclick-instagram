@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Right-Click Instagram",
+  "version": "1.0.0",
+  "description": "Enable right-click to copy and save Instagram images.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
