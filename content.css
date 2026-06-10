@@ -1,0 +1,4 @@
+:is(div, a):has(> img) > div:not(:has(*)),
+:is(div, a):has(> img) ~ div:not(:has(*)) {
+    pointer-events: none !important;
+}
